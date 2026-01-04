@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+    background: radial-gradient(circle, #000000, #1c1c1c);
+    color: #e0e0e0;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(90deg, #000000, #2c2c2c);
+}
+
+header h1 {
+    color: gold;
+}
+
+.movies {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.movie-card {
+    background: #111;
+    width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(255,215,0,0.15);
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.meta {
+    color: gold;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 12px;
+    padding: 12px;
+    width: 100%;
+    background: linear-gradient(90deg, gold, #ffcc00);
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}

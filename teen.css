@@ -1,0 +1,41 @@
+body {
+    background: linear-gradient(135deg, #000428, #004e92);
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    font-size: 2em;
+    background: black;
+}
+
+.movies {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.movie-card {
+    background: #111;
+    width: 250px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.movie-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #00e5ff;
+    border: none;
+    font-weight: bold;
+}

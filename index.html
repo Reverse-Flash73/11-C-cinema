@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>11 C Mall Cinema</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<header>
+    <h1>Welcome to 11 C Mall Cinema</h1>
+    <p>Choose your audience type and start booking your movies!</p>
+</header>
+
+<form id="entryForm">
+    <input type="text" id="username" placeholder="Your Name" required>
+    <input type="number" id="age" placeholder="Your Age" required>
+    <select id="audience" required>
+        <option value="">Select Audience</option>
+        <option value="teen">Teen / Student</option>
+        <option value="family">Family</option>
+        <option value="premium">Premium</option>
+        <option value="general">General Public</option>
+    </select>
+    <button type="submit">Enter Cinema</button>
+</form>
+
+<script src="js/router.js"></script>
+</body>
+</html>
